@@ -1,16 +1,25 @@
-## Hi there 👋
+# Mohammed Adel Saeed Ali
 
-<!--
-**masax300-ux/masax300-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## مسؤول أنظمة وبيانات
 
-Here are some ideas to get you started:
+أعمل في مجال إدارة الأنظمة والبيانات، وأهتم بتحويل البيانات إلى تقارير ورؤى واضحة تدعم اتخاذ القرار وتحسين العمل اليومي.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## المهارات الأساسية
+
+- **SQL:** الاستعلام عن البيانات، وربط الجداول، والتجميع، وإعداد تقارير تشغيلية.
+- **Python:** تنظيف البيانات، وأتمتة المهام المتكررة، وإعداد ملخصات قابلة لإعادة الاستخدام.
+- **Power BI:** بناء لوحات متابعة ومؤشرات أداء وتقارير تفاعلية.
+- **إدارة الأنظمة والبيانات:** تنظيم البيانات، ومتابعة جودتها، وتوثيق الإجراءات.
+
+## مشاريع هذا الحساب
+
+- [sql-data-analysis](https://github.com/masax300-ux/sql-data-analysis) — أمثلة SQL تعليمية لتحليل بيانات تجريبية وإعداد مؤشرات تشغيلية.
+- [python-data-automation](https://github.com/masax300-ux/python-data-automation) — أدوات Python بسيطة لتنظيف ملفات CSV وتلخيصها.
+- [powerbi-dashboard-templates](https://github.com/masax300-ux/powerbi-dashboard-templates) — إرشادات وقوالب تخطيط للوحات Power BI ومؤشرات الأداء.
+
+> المشاريع المنشورة هنا أمثلة تطبيقية وتستخدم بيانات تجريبية، وهي مخصصة لعرض المهارات وطريقة العمل.
+
+## التواصل
+
+- البريد الإلكتروني: masax300@gmail.com
+- GitHub: https://github.com/masax300-ux
